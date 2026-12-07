@@ -36,7 +36,7 @@ The other examples below demonstrate explicit settings for particular experiment
 
 | File | Modality | What it requests |
 | --- | --- | --- |
-| [pdl1.json](pdl1.json) | Preset-based quickstart | The `hPDL1` target plus the `binder` preset; use this file with modality and property flags. |
+| [01_pdl1.json](01_pdl1.json) | Preset-based quickstart | The `hPDL1` target plus the `binder` preset; use this file with modality and property flags. |
 | [pdl1_custom_target.json](pdl1_custom_target.json) | Custom target | A target defined by your own PDB file and hotspots, in place of a shipped named preset; the minimal layout for writing your own target. |
 | [pdl1_denovo.json](pdl1_denovo.json) | De novo miniprotein | One structured target; 60–100 residue binders. |
 | [pdl1_ortholog_pair.json](pdl1_ortholog_pair.json) | Multitargeting | One sequence against the `hPDL1` and `mPDL1` targets, each with its own hotspots. |
