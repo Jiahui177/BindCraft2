@@ -1,3 +1,4 @@
+#使用显示输入。注意：这里必须是“targets”，“target”为引用的固定参数
 {
   "modality": "binder",
   "campaign_name": "my_pdl1_binders",
