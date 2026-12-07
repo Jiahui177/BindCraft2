@@ -1,3 +1,5 @@
+#就是把前面的多target和detarget接合起来。
+#一个隐藏信息：除了我们设计的threshold或weight，detarget的计算中有一个hard约束，即为接触<3。因此，我们设置出值主要针对于结构互补性
 {
   "modality": "binder",
   "campaign_name": "crossreactive_pdl1",
