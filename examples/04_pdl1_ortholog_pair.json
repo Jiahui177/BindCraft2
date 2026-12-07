@@ -1,3 +1,4 @@
+#很厉害的功能。这里的两个target分别是人类PDL1和小鼠PDL1。设计的目标是设计一个binder，让它可以同时识别两个target（和我的Master project很像对吧）
 {
   "target": [
     "hPDL1",
