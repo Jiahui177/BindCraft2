@@ -1,0 +1,29 @@
+#If you check the target, you will know this target is a 13aa peptide with no 3D structure (in put is in .fasta)
+{
+  "target": "dynorphin_a",
+  "binder_lengths": [
+    55,
+    65,
+    75
+  ],
+  #以下两个数字分别为采样窗口的最短和最长，也就是最短13，最长13.因为这条肽只有13aa，这个数字的意思即为整条肽链。（注意：这个参数只能设定最短和最长，不是窗口位置）
+  "crop_fasta_sequence": [
+    13,
+    13
+  ],
+  "number_of_final_designs": 5,
+  "max_trajectories": 150,
+  #如果binder偏移短肽中心，是否应该罚分。此处的0.1代表超过0.7（看下面的“radius_ratio”）后每A扣的分
+  "weights_com_distance": 0.1,
+  "losses": {
+    "com_distance": {
+      "params": {
+        "radius_ratio": 0.7
+      }
+    }
+  },
+  "min_plddt_refine": 0.65,
+  "min_plddt_mutate": 0.65,
+  "min_iptm_final": 0.5,
+  "project_folder": "results/dynorphin_idr"
+}
