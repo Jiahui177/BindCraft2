@@ -1,3 +1,4 @@
+#以hPDL1为target,hPD1为detarget（detarget的定义是在json里实现，你也可以把每个target都展开写而不是引用另一个json）。binder不能和detarget结合
 {
   "target": [
     "hPDL1",
